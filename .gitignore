@@ -1,0 +1,18 @@
+# Python and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Raw or regenerated large data extracts
+/orders.csv
+/data/*.csv
+/data/*.db
+/data/*.sqlite
+/data/*.sqlite3

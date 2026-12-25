@@ -1,0 +1,175 @@
+{
+  "gross_margin_on_goods": 0.22,
+  "since_launch_total": {
+    "gmv": 97003805.43999998,
+    "discount": 2011185.7600000002,
+    "delivery_fee": 2505470.0,
+    "net_revenue": 23403846.329599995,
+    "rider_cost": 6728164.0,
+    "packaging_cost": 1216082.0,
+    "night_store_cost": 2060800.0,
+    "refund_margin_impact": 414211.82660000003,
+    "contribution_margin": 12984588.502999999,
+    "gmv_net_of_discount": 94992619.67999998
+  },
+  "by_hour_band": [
+    {
+      "hour_band": "Day",
+      "orders": 144383,
+      "gmv_per_order": 575.3007707278558,
+      "net_revenue_per_order": 138.9863402145682,
+      "rider_cost_per_order": 34.81206236191241,
+      "packaging_cost_per_order": 7.0,
+      "night_store_cost_per_order": 0.0,
+      "refund_margin_impact_per_order": 2.291351509526745,
+      "contribution_margin_per_order": 94.88292634312904
+    },
+    {
+      "hour_band": "Night",
+      "orders": 29343,
+      "gmv_per_order": 475.07597246361996,
+      "net_revenue_per_order": 113.70962650035784,
+      "rider_cost_per_order": 58.0,
+      "packaging_cost_per_order": 7.0,
+      "night_store_cost_per_order": 70.23140101557442,
+      "refund_margin_impact_per_order": 2.8415506798895818,
+      "contribution_margin_per_order": -24.363325195106157
+    }
+  ],
+  "by_hour": [
+    {
+      "hour": 0,
+      "orders": 12281,
+      "contribution_margin_per_order": -24.16915341814224
+    },
+    {
+      "hour": 1,
+      "orders": 8796,
+      "contribution_margin_per_order": -24.41277590588596
+    },
+    {
+      "hour": 2,
+      "orders": 5303,
+      "contribution_margin_per_order": -24.318218371831875
+    },
+    {
+      "hour": 3,
+      "orders": 2963,
+      "contribution_margin_per_order": -25.102055071818345
+    },
+    {
+      "hour": 6,
+      "orders": 1407,
+      "contribution_margin_per_order": 96.74367434257285
+    },
+    {
+      "hour": 7,
+      "orders": 2922,
+      "contribution_margin_per_order": 96.16794702258727
+    },
+    {
+      "hour": 8,
+      "orders": 4297,
+      "contribution_margin_per_order": 94.43848340702816
+    },
+    {
+      "hour": 9,
+      "orders": 5903,
+      "contribution_margin_per_order": 94.97145143147551
+    },
+    {
+      "hour": 10,
+      "orders": 7253,
+      "contribution_margin_per_order": 95.29246259478838
+    },
+    {
+      "hour": 11,
+      "orders": 8763,
+      "contribution_margin_per_order": 95.23917788428619
+    },
+    {
+      "hour": 12,
+      "orders": 8742,
+      "contribution_margin_per_order": 97.00874193548387
+    },
+    {
+      "hour": 13,
+      "orders": 7191,
+      "contribution_margin_per_order": 96.45725693227645
+    },
+    {
+      "hour": 14,
+      "orders": 7345,
+      "contribution_margin_per_order": 96.58901192648061
+    },
+    {
+      "hour": 15,
+      "orders": 7226,
+      "contribution_margin_per_order": 95.84011624688625
+    },
+    {
+      "hour": 16,
+      "orders": 8931,
+      "contribution_margin_per_order": 96.85524859478221
+    },
+    {
+      "hour": 17,
+      "orders": 10199,
+      "contribution_margin_per_order": 94.45452856162369
+    },
+    {
+      "hour": 18,
+      "orders": 11572,
+      "contribution_margin_per_order": 94.46163707224333
+    },
+    {
+      "hour": 19,
+      "orders": 13255,
+      "contribution_margin_per_order": 95.44310937759336
+    },
+    {
+      "hour": 20,
+      "orders": 13008,
+      "contribution_margin_per_order": 96.0132686193112
+    },
+    {
+      "hour": 21,
+      "orders": 11713,
+      "contribution_margin_per_order": 96.1270478101255
+    },
+    {
+      "hour": 22,
+      "orders": 8833,
+      "contribution_margin_per_order": 87.25817160647573
+    },
+    {
+      "hour": 23,
+      "orders": 5823,
+      "contribution_margin_per_order": 88.33085454233213
+    }
+  ],
+  "by_city": [
+    {
+      "city": "Gurugram",
+      "orders": 31009,
+      "contribution_margin_per_order": 70.20147167596505
+    },
+    {
+      "city": "Hyderabad",
+      "orders": 30642,
+      "contribution_margin_per_order": 70.20351239475231
+    },
+    {
+      "city": "Mumbai",
+      "orders": 53326,
+      "contribution_margin_per_order": 76.79537058845591
+    },
+    {
+      "city": "Bengaluru",
+      "orders": 58749,
+      "contribution_margin_per_order": 77.64123830192855
+    }
+  ],
+  "night_positive": false,
+  "refund_gmv_total": 1882781.0299999998
+}
