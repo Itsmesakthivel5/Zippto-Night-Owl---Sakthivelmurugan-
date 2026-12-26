@@ -4,6 +4,11 @@ __pycache__/
 .venv/
 venv/
 
+# Temporary files and logs
+*.tmp
+*.temp
+*.log
+
 # Local secrets
 .env
 .env.*
